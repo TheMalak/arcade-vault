@@ -10,6 +10,6 @@
 - A retro games container (contenedor de juegos retro).
 
 ## Core Rules & Workflows
-1. **Spec-Driven Design**: Always use Spec-Driven Design via `/spec` and `/spec-impl`.
+1. **Spec-Driven Design**: Only use Spec-Driven Design when the user explicitly requests it via `/spec` or `/spec-impl`.
 2. **Frontend & UI**: Refer to [.agents/skills/frontend-design/SKILL.md](file:///.agents/skills/frontend-design/SKILL.md) for UI tasks.
 3. **Next.js Standards**: Follow Next.js App Router conventions (layouts, pages, and components under `app/`).
