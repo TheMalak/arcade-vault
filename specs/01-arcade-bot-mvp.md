@@ -132,16 +132,16 @@ export interface ScoreEntry {
 
 ## 4. Criterios de Aceptación (Acceptance Criteria)
 
-- [ ] Las 5 pantallas principales son accesibles mediante rutas nativas de Next.js (`/`, `/auth`, `/detalle/[id]`, `/reproductor/[id]`, `/salon`).
-- [ ] La barra de navegación común se renderiza correctamente, muestra el estado de inicio de sesión y permite navegar entre las secciones.
-- [ ] La biblioteca de juegos permite filtrar por categorías y buscar por texto de forma instantánea.
-- [ ] El efecto tilt 3D responde dinámicamente al cursor del ratón sobre las tarjetas de juegos.
-- [ ] La pantalla de login simula la autenticación en memoria actualizando el contexto de la aplicación.
-- [ ] El reproductor cuenta con un marcador que incrementa automáticamente el puntaje mientras el juego esté en curso y no pausado.
-- [ ] Al pulsar "FIN" en el reproductor, se despliega el modal de "FIN DEL JUEGO", permitiendo ingresar las iniciales del jugador y guardarlas.
-- [ ] Las puntuaciones guardadas en el reproductor se reflejan dinámicamente en la tabla del Salón de la Fama correspondiente al juego en la sesión activa.
-- [ ] El Salón de la Fama cuenta con el podio visual para las 3 mejores posiciones y muestra la sección personalizada "TU MEJOR MARCA" si hay sesión de usuario activa.
-- [ ] El diseño visual es fiel a las directrices de `references/templates/styles.css` con estilización de neón, CRT y fuentes retro importadas.
+- [x] Las 5 pantallas principales son accesibles mediante rutas nativas de Next.js (`/`, `/auth`, `/detalle/[id]`, `/reproductor/[id]`, `/salon`).
+- [x] La barra de navegación común se renderiza correctamente, muestra el estado de inicio de sesión y permite navegar entre las secciones.
+- [x] La biblioteca de juegos permite filtrar por categorías y buscar por texto de forma instantánea.
+- [x] El efecto tilt 3D responde dinámicamente al cursor del ratón sobre las tarjetas de juegos.
+- [x] La pantalla de login simula la autenticación en memoria actualizando el contexto de la aplicación.
+- [x] El reproductor cuenta con un marcador que incrementa automáticamente el puntaje mientras el juego esté en curso y no pausado.
+- [x] Al pulsar "FIN" en el reproductor, se despliega el modal de "FIN DEL JUEGO", permitiendo ingresar las iniciales del jugador y guardarlas.
+- [x] Las puntuaciones guardadas en el reproductor se reflejan dinámicamente en la tabla del Salón de la Fama correspondiente al juego en la sesión activa.
+- [x] El Salón de la Fama cuenta con el podio visual para las 3 mejores posiciones y muestra la sección personalizada "TU MEJOR MARCA" si hay sesión de usuario activa.
+- [x] El diseño visual es fiel a las directrices de `references/templates/styles.css` con estilización de neón, CRT y fuentes retro importadas.
 
 ---
 
