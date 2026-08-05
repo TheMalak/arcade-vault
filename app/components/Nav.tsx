@@ -13,7 +13,7 @@ export default function Nav() {
 
   const isActive = (path: string) => {
     if (path === "/") {
-      return pathname === "/" || pathname.startsWith("/detalle") || pathname.startsWith("/reproductor");
+      return pathname === "/";
     }
     return pathname.startsWith(path);
   };
@@ -34,11 +34,17 @@ export default function Nav() {
         </Link>
         <div className="links">
           <Link href="/" className={isActive("/") ? "active" : ""}>
+            Inicio
+          </Link>
+          <Link href="/games" className={isActive("/games") ? "active" : ""}>
             Biblioteca
           </Link>
           <Link href="/salon" className={isActive("/salon") ? "active" : ""}>
             Salón de la Fama
           </Link>
+          <span className="nav-link-disabled" style={{ padding: "10px 14px", fontFamily: "var(--pixel)", fontSize: "9px", letterSpacing: "0.16em", color: "var(--ink-faint)", cursor: "not-allowed" }}>
+            Acerca de
+          </span>
         </div>
         <div className="spacer"></div>
         <div className="coin-counter">
@@ -62,7 +68,7 @@ export default function Nav() {
           ≡
         </button>
       </nav>
-
+ 
       <div
         className={`av-mobile-backdrop${open ? " open" : ""}`}
         onClick={() => setOpen(false)}
@@ -72,11 +78,17 @@ export default function Nav() {
           MENÚ
         </div>
         <Link href="/" className={isActive("/") ? "active" : ""} onClick={() => setOpen(false)}>
+          Inicio
+        </Link>
+        <Link href="/biblioteca" className={isActive("/biblioteca") ? "active" : ""} onClick={() => setOpen(false)}>
           Biblioteca
         </Link>
         <Link href="/salon" className={isActive("/salon") ? "active" : ""} onClick={() => setOpen(false)}>
           Salón de la Fama
         </Link>
+        <span style={{ padding: "14px 12px", fontFamily: "var(--pixel)", fontSize: "11px", color: "var(--ink-faint)", borderBottom: "1px dashed var(--line-2)", cursor: "not-allowed" }}>
+          Acerca de
+        </span>
         {user ? (
           <button
             onClick={() => {
